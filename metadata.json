@@ -1,0 +1,6 @@
+{
+  "name": "Agente XPTO - Seguros Auto",
+  "description": "Assistente virtual de IA para seguros de automóveis da Seguradora XPTO, com suporte a protocolos de escalação e base de conhecimento técnica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Chat", "Insurance Services", "Protocol Escalation"]
+}
